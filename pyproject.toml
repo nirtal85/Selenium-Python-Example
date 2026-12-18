@@ -16,9 +16,7 @@ dependencies = [
   "allure-pytest==2.16.2",
   "assertpy==2.36.1",
   "dataclasses-json==0.6.7",
-  # Deprecated 3 requires Python 3.12; retain support for Python 3.11.
-  "deprecated==3.0.1; python_version < '3.12'",
-  "deprecated==3.0.1; python_version >= '3.12'",
+  "deprecated==3.0.1",
   "mailinator-python-client-2==1.0.9",
   "mysql-connector-python==26.10.0",
   "pytest==9.2.0",
@@ -36,7 +34,7 @@ dependencies = [
   "visual-regression-tracker==6.0.0",
   "xlrd==2.0.2"
 ]
-requires-python = ">=3.11,<4"
+requires-python = ">=3.15,<4"
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]
@@ -68,7 +66,7 @@ testpaths = [
 [tool.ruff]
 exclude = [".venv", "env"]
 line-length = 100
-target-version = "py311"
+target-version = "py315"
 
 [tool.ruff.lint]
 ignore = [
